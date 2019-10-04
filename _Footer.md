@@ -1,1 +1,1 @@
-[English](https://github.com/soonoo/committrs.io/wiki/English)     [한국어](https://github.com/soonoo/committrs.io/wiki/한국어)
+[\[English\]](https://github.com/soonoo/committrs.io/wiki/English) | [\[한국어\]](https://github.com/soonoo/committrs.io/wiki/한국어)
